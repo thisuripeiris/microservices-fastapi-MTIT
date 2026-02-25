@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# MyPy / Pyright / caches
+.mypy_cache/
+.mypy_cache
+.pyre/
+.pytype/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env vars
+.env
+.env.*
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Pydantic/fastapi uploaded files
+uploads/
+
+# Docker
+docker-compose.override.yml
+
+# Node
+node_modules/
+
+# Local python wheel build
+*.whl
+
+# Temporary
+*.tmp
+
+# VS Code workspace
+*.code-workspace
